@@ -1,0 +1,21 @@
+[project]
+name = "prscs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "irdinsmore1", email = "irdinsmore1@geisinger.edu" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "h5py>=3.15.1",
+    "numpy>=2.4.2",
+    "scipy>=1.17.0",
+]
+
+[project.scripts]
+prscs = "prscs:main"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9"]
+build-backend = "uv_build"

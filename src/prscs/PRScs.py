@@ -20,9 +20,9 @@ import os
 import sys
 import getopt
 
-import parse_genet
-import mcmc_gtb
-import gigrnd
+import prscs.parse_genet as parse_genet
+import prscs.mcmc_gtb as mcmc_gtb
+import prscs.gigrnd as gigrnd
 
 
 def parse_param():
